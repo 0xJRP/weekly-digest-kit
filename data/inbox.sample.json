@@ -1,0 +1,11 @@
+{
+  "_comment": "Sample inbox feed (read-only). In production this is replaced by a real pull from Gmail / Outlook (e.g. threads in your inbox where the last message is from someone else and you have not replied). Each thread has: subject, from, last_message_at (ISO), snippet, and awaiting_reply (true if the ball is in your court). The kit only READS these to flag who is waiting on you. It never sends, replies to, archives, or labels anything.",
+  "threads": [
+    { "subject": "Re: SOW draft: couple of questions", "from": "Dana Reyes <dana.reyes@acme.example>", "last_message_at": "2026-06-19T16:42:00-07:00", "snippet": "Thanks for sending this over. Two questions on the payment schedule before we sign off...", "awaiting_reply": true },
+    { "subject": "Invoice #1042: when can we expect payment?", "from": "billing@vendorworks.example", "last_message_at": "2026-06-18T09:10:00-07:00", "snippet": "Following up on invoice #1042, now 6 days past due. Let us know the status.", "awaiting_reply": true },
+    { "subject": "Intro: you <> Jordan at Northwind", "from": "Sam Okafor <sam@okaforadvisory.example>", "last_message_at": "2026-06-17T14:05:00-07:00", "snippet": "Connecting you both: Jordan runs ops at Northwind and is looking for exactly what you do.", "awaiting_reply": true },
+    { "subject": "Re: board deck: slide 7 numbers", "from": "Priya Anand <priya@yourco.example>", "last_message_at": "2026-06-19T08:20:00-07:00", "snippet": "Can you confirm the churn figure on slide 7 before I lock the deck?", "awaiting_reply": true },
+    { "subject": "Out of office next week", "from": "Marcus Lee <marcus@yourco.example>", "last_message_at": "2026-06-16T17:30:00-07:00", "snippet": "Heads up, I'll be out Mon-Tue. Coverage is sorted.", "awaiting_reply": false },
+    { "subject": "Newsletter: 5 trends for H2", "from": "news@industrydigest.example", "last_message_at": "2026-06-19T06:00:00-07:00", "snippet": "This week in the industry...", "awaiting_reply": false }
+  ]
+}

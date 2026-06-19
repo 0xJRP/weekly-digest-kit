@@ -1,0 +1,33 @@
+{
+  "name": "weekly-digest-kit",
+  "version": "1.0.0",
+  "description": "A read-only weekly business brief, written by Claude and delivered on a schedule. It pulls this week's meetings (calendar), threads awaiting your reply (inbox), and your top numbers (a metrics CSV or Google Sheet), then Claude synthesizes a one-page brief: what is on your calendar, who is waiting on you, the numbers that matter, and a plain-English 'what changed.' Delivered by email or Telegram. Entirely read-only: it reads from sources you own and never replies, books, edits, or moves money. A clean scheduled-task pattern (cron / Task Scheduler) you can run yourself.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rabbithole Consulting",
+  "homepage": "https://rabbithole.consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xJRP/weekly-digest-kit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "weekly-digest": "src/cli.js"
+  },
+  "scripts": {
+    "setup": "node src/setup.js",
+    "dryrun": "node src/cli.js dryrun",
+    "digest": "node src/cli.js digest",
+    "mcp": "node src/mcp-server.js",
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "nodemailer": "^9.0.1",
+    "zod": "^4.0.0"
+  }
+}

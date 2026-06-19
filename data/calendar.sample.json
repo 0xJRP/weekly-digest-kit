@@ -1,0 +1,13 @@
+{
+  "_comment": "Sample calendar feed (read-only). In production this is replaced by a real pull from Google Calendar, Outlook, or an .ics export. Each event has: title, start (ISO), end (ISO), attendees (names/emails), and an optional location/notes. The kit never creates, edits, or responds to events: it only reads them to summarize your week.",
+  "timezone": "America/Los_Angeles",
+  "events": [
+    { "title": "Weekly sales sync", "start": "2026-06-22T09:00:00-07:00", "end": "2026-06-22T09:30:00-07:00", "attendees": ["You", "Priya Anand", "Marcus Lee"], "location": "Zoom", "notes": "Review pipeline, Q3 targets." },
+    { "title": "Acme Co. discovery call", "start": "2026-06-22T13:00:00-07:00", "end": "2026-06-22T14:00:00-07:00", "attendees": ["You", "Dana Reyes (Acme)"], "location": "Google Meet", "notes": "First call. Scoping a 12-month engagement." },
+    { "title": "1:1 with Marcus", "start": "2026-06-23T11:00:00-07:00", "end": "2026-06-23T11:30:00-07:00", "attendees": ["You", "Marcus Lee"], "location": "Office", "notes": "" },
+    { "title": "Board prep working session", "start": "2026-06-24T15:00:00-07:00", "end": "2026-06-24T16:30:00-07:00", "attendees": ["You", "Priya Anand"], "location": "Zoom", "notes": "Finalize the June board deck." },
+    { "title": "Acme Co. proposal review", "start": "2026-06-25T10:00:00-07:00", "end": "2026-06-25T10:45:00-07:00", "attendees": ["You", "Dana Reyes (Acme)", "Priya Anand"], "location": "Google Meet", "notes": "Walk through the draft SOW." },
+    { "title": "Lunch with mentor", "start": "2026-06-25T12:30:00-07:00", "end": "2026-06-25T13:30:00-07:00", "attendees": ["You", "Sam Okafor"], "location": "Cafe Vista", "notes": "" },
+    { "title": "Quarterly numbers deep-dive", "start": "2026-06-26T14:00:00-07:00", "end": "2026-06-26T15:00:00-07:00", "attendees": ["You", "Marcus Lee", "Priya Anand"], "location": "Office", "notes": "Go through the metrics before month-end." }
+  ]
+}

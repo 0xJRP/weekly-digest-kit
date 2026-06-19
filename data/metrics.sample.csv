@@ -1,0 +1,9 @@
+metric,unit,this_week,last_week,target
+New leads,count,18,12,15
+Demos booked,count,6,7,8
+Proposals sent,count,4,2,3
+Revenue won,USD,42000,28500,40000
+Cash in bank,USD,118400,121900,100000
+Open support tickets,count,9,14,10
+Website signups,count,73,61,70
+Net Promoter Score,score,52,48,50

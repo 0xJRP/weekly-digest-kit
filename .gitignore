@@ -1,0 +1,26 @@
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.token
+*.tokens
+*-token.json
+token.json
+tokens.json
+credentials.json
+
+# Dependencies
+node_modules/
+
+# Generated digests (the briefs the kit renders)
+out/*.html
+out/*.txt
+out/*.md
+!out/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/
